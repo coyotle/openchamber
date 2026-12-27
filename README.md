@@ -1,5 +1,9 @@
 # OpenChamber
 
+> [!WARNING]
+> This repository no longer builds or publishes Docker images. Use the official image instead:
+> `ghcr.io/openchamber/openchamber:latest`
+
 Self-hosted Docker image of [OpenChamber](https://github.com/openchamber/openchamber) — an open-source workspace for running, supervising, and reviewing AI coding work across desktop, browser, editor, and mobile.
 
 ## What is this repo?
